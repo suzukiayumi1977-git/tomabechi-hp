@@ -1,5 +1,5 @@
 window.CLINIC_DATA = {
-  name: "とまべち筋整骨院",
+  name: "とまべち筋整復院",
   phone: {
     display: "019-635-5535",
     tel: "0196355535"
@@ -13,7 +13,7 @@ window.CLINIC_DATA = {
   hours: {
     rows: [
       { day: "月〜金", hours: "午前 8:30〜12:30 / 午後 14:30〜20:00", note: "" },
-      { day: "土曜日", hours: "8:30〜15:00", note: "休憩なし" }
+      { day: "土曜日", hours: "8:30〜15:00", note: "" }
     ],
     closed: "日曜・祝日",
     sourceUrl: null,
